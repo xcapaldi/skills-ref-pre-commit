@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skills-ref-pre-commit"
+version = "0.1.0"
+description = "Pre-commit hook for Agent Skills validation using skills-ref"
+requires-python = ">=3.9"
+dependencies = [
+    "skills-ref @ git+https://github.com/agentskills/agentskills",
+]
+
+[project.scripts]
+skills-ref-validate = "skills_ref_pre_commit.hook:main"
