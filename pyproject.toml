@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Pre-commit hook for Agent Skills validation using skills-ref"
 requires-python = ">=3.9"
 dependencies = [
-    "skills-ref @ git+https://github.com/agentskills/agentskills",
+    "skills-ref @ git+https://github.com/agentskills/agentskills#subdirectory=skills-ref",
 ]
 
 [project.scripts]
